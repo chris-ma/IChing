@@ -24,6 +24,11 @@ export default function LoginPage() {
     setLoading(true);
     setError("");
     const { auth } = getFirebaseClient();
+    if (!auth) {
+      setError("Authentication is not configured. Please add Firebase credentials.");
+      setLoading(false);
+      return;
+    }
     try {
       if (mode === "login") {
         await signInWithEmailAndPassword(auth, email, password);
@@ -33,7 +38,7 @@ export default function LoginPage() {
       router.push("/dashboard");
     } catch (err) {
       const msg = (err as { message?: string }).message ?? "Authentication failed";
-      setError(msg.replace("Firebase: ", "").replace(" (auth/wrong-password).", "").replace(" (auth/user-not-found).", "").replace(" (auth/email-already-in-use).", "").replace(" (auth/weak-password).", ""));
+      setError(msg.replace("Firebase: ", "").replace(/ \(auth\/[^)]+\)\.?/g, ""));
     } finally {
       setLoading(false);
     }
@@ -43,6 +48,11 @@ export default function LoginPage() {
     setLoading(true);
     setError("");
     const { auth } = getFirebaseClient();
+    if (!auth) {
+      setError("Authentication is not configured. Please add Firebase credentials.");
+      setLoading(false);
+      return;
+    }
     try {
       const provider = new GoogleAuthProvider();
       await signInWithPopup(auth, provider);
