@@ -1,0 +1,63 @@
+{
+  "elementDirections": {
+    "Wood":  { "favorable": ["East", "Southeast"], "unfavorable": ["West", "Northwest"] },
+    "Fire":  { "favorable": ["South", "East", "Southeast"], "unfavorable": ["North"] },
+    "Earth": { "favorable": ["Northeast", "Southwest", "Center"], "unfavorable": ["East", "Southeast"] },
+    "Metal": { "favorable": ["West", "Northwest", "North"], "unfavorable": ["South", "East"] },
+    "Water": { "favorable": ["North", "West", "Northwest"], "unfavorable": ["South", "Center"] }
+  },
+  "luckyColors": {
+    "Wood":  { "primary": ["#4a7c59", "#2d6a4f"], "names": ["Emerald Green", "Forest Green", "Teal", "Bamboo Green"] },
+    "Fire":  { "primary": ["#c0392b", "#e74c3c"], "names": ["Cinnabar Red", "Coral", "Bright Orange", "Crimson"] },
+    "Earth": { "primary": ["#c8a951", "#d4ac0d"], "names": ["Imperial Yellow", "Amber", "Terracotta", "Ochre"] },
+    "Metal": { "primary": ["#aeb8c2", "#D4AF37"], "names": ["Silver White", "Gold", "Pearl", "Champagne"] },
+    "Water": { "primary": ["#2471a3", "#1a5276"], "names": ["Midnight Blue", "Navy", "Charcoal", "Deep Black"] }
+  },
+  "luckyItems": {
+    "Wood":  ["Bamboo plant", "Green jade pendant", "Wooden dragon carving", "Potted bonsai", "Green aventurine crystal", "Peach blossom painting"],
+    "Fire":  ["Red lantern", "Phoenix artwork", "Ruby or garnet crystal", "Candle holder", "Red coral", "Sun motif decoration"],
+    "Earth": ["Yellow citrine crystal", "Terracotta pot", "Mountain landscape painting", "Porcelain vase", "Natural stone", "Amethyst geode"],
+    "Metal": ["Wind chimes (6 or 8 rods)", "Gold coins", "Singing bowl", "White quartz", "Metal dragon turtle", "Silver jewelry"],
+    "Water": ["Aquarium or water feature", "Black tourmaline", "Blue sapphire", "Flowing water painting", "Wave motif art", "Obsidian sphere"]
+  },
+  "avoidItems": {
+    "Wood":  ["Excessive metal decor", "Sharp metal objects", "White or gray palette"],
+    "Fire":  ["Dark blue or black decor", "Water features in South", "Mirrors facing doorways"],
+    "Earth": ["Excessive wood or plants", "Blue-green dominant rooms", "Cluttered spaces"],
+    "Metal": ["Fire element (red, triangle shapes)", "Excessive lighting", "Candles in West"],
+    "Water": ["Excessive earth tones", "Yellow in North sector", "Blockages at entrance"]
+  },
+  "luckyProfessions": {
+    "Wood":  ["Teacher", "Doctor", "Writer", "Environmentalist", "Herbalist", "Social Worker", "Therapist"],
+    "Fire":  ["Entertainer", "Chef", "Marketing Executive", "Designer", "Politician", "Photographer", "Actor"],
+    "Earth": ["Accountant", "Real Estate Agent", "Farmer", "Counselor", "Property Developer", "Archaeologist"],
+    "Metal": ["Lawyer", "Engineer", "Banker", "Surgeon", "Jeweler", "Military", "Financial Analyst"],
+    "Water": ["Philosopher", "Artist", "Researcher", "Diplomat", "Sailor", "Fisherman", "Psychologist"]
+  },
+  "compatiblePeople": {
+    "Wood":  ["Water people (they nourish you)", "Earth people (you support them, balanced)"],
+    "Fire":  ["Wood people (they fuel you)", "Earth people (you strengthen them)"],
+    "Earth": ["Fire people (they generate you)", "Metal people (you strengthen them)"],
+    "Metal": ["Earth people (they produce you)", "Water people (you generate them)"],
+    "Water": ["Metal people (they generate you)", "Wood people (you nourish them)"]
+  },
+  "avoidPeople": {
+    "Wood":  ["Metal people (they cut you)", "Other strong Wood people when you are also strong"],
+    "Fire":  ["Water people (they extinguish you)", "Metal people drain your resources"],
+    "Earth": ["Wood people (they deplete you)", "Other strong Earth when Earth is excessive"],
+    "Metal": ["Fire people (they melt you)", "Wood people when Metal is weak"],
+    "Water": ["Earth people (they dam you)", "Fire people when Water is weak"]
+  },
+  "luckyDirectionsForActivity": {
+    "bedroom": "your Sheng Qi direction (based on Kua number)",
+    "study": "your Tian Yi direction for academic luck",
+    "office_desk": "face your Fu Wei or Sheng Qi direction",
+    "front_door": "align with your personal Kua's best direction"
+  },
+  "seasonalEnergy": {
+    "Spring": { "element": "Wood", "theme": "Growth and new beginnings", "focus": "Career and health initiatives" },
+    "Summer": { "element": "Fire", "theme": "Expansion and expression", "focus": "Fame, recognition and relationships" },
+    "Autumn": { "element": "Metal", "theme": "Harvesting and refining", "focus": "Wealth consolidation and completion" },
+    "Winter": { "element": "Water", "theme": "Stillness and reflection", "focus": "Wisdom, rest and inner cultivation" }
+  }
+}

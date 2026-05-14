@@ -1,0 +1,135 @@
+{
+  "period": 9,
+  "periodStart": 2024,
+  "periodEnd": 2043,
+  "reigningStar": 9,
+  "loShuBase": [4, 9, 2, 3, 5, 7, 8, 1, 6],
+  "stars": [
+    {
+      "number": 1,
+      "chinese": "一白",
+      "name": "White 1",
+      "element": "Water",
+      "nature": "Auspicious",
+      "quality": "Career, Intelligence, Romance, Scholarly Success",
+      "color": "White",
+      "planet": "Mercury",
+      "activationItems": ["water feature", "metal wind chimes", "white crystals"],
+      "remedies": [],
+      "description": "The Star of Triumph. Brings career advancement, academic success, and romance luck. Excellent for those in competitive fields."
+    },
+    {
+      "number": 2,
+      "chinese": "二黑",
+      "name": "Black 2",
+      "element": "Earth",
+      "nature": "Inauspicious",
+      "quality": "Illness, Obstacles, Health Issues",
+      "color": "Black",
+      "planet": "Saturn",
+      "activationItems": [],
+      "remedies": ["metal wind chimes", "six metal coins", "wu lou gourd"],
+      "description": "The Illness Star. Associated with health problems, obstacles, and misfortune. Suppress with metal cures."
+    },
+    {
+      "number": 3,
+      "chinese": "三碧",
+      "name": "Jade 3",
+      "element": "Wood",
+      "nature": "Inauspicious",
+      "quality": "Conflict, Arguments, Legal Issues",
+      "color": "Jade/Green",
+      "planet": "Jupiter",
+      "activationItems": [],
+      "remedies": ["red items", "fire element", "red crystals"],
+      "description": "The Conflict Star. Brings arguments, disputes, legal troubles, and misunderstandings. Use fire cures to exhaust its energy."
+    },
+    {
+      "number": 4,
+      "chinese": "四绿",
+      "name": "Green 4",
+      "element": "Wood",
+      "nature": "Auspicious",
+      "quality": "Romance, Creativity, Academic Success, Travel",
+      "color": "Green",
+      "planet": "Jupiter",
+      "activationItems": ["plants", "wooden objects", "green crystals", "books"],
+      "remedies": [],
+      "description": "The Romance and Academic Star. Favors writers, students, artists, and those seeking love. Enhance with wood elements."
+    },
+    {
+      "number": 5,
+      "chinese": "五黄",
+      "name": "Yellow 5",
+      "element": "Earth",
+      "nature": "Highly Inauspicious",
+      "quality": "Disasters, Misfortune, Accidents, Loss",
+      "color": "Yellow",
+      "planet": "Saturn",
+      "activationItems": [],
+      "remedies": ["six metal coins", "large metal objects", "salt water cure"],
+      "description": "The Calamity Star. The most dangerous star. Brings misfortune, disasters, and serious setbacks. Must be suppressed with strong metal cures."
+    },
+    {
+      "number": 6,
+      "chinese": "六白",
+      "name": "White 6",
+      "element": "Metal",
+      "nature": "Auspicious",
+      "quality": "Power, Authority, Military Success, Heaven Luck",
+      "color": "White/Silver",
+      "planet": "Venus",
+      "activationItems": ["metal objects", "white crystals", "six-rod wind chime"],
+      "remedies": [],
+      "description": "The Heaven Star. Brings power, authority, and recognition from superiors. Excellent for leaders and those seeking promotion."
+    },
+    {
+      "number": 7,
+      "chinese": "七赤",
+      "name": "Red 7",
+      "element": "Metal",
+      "nature": "Inauspicious (in Period 9)",
+      "quality": "Robbery, Betrayal, Accidents, Mouth Injuries",
+      "color": "Red",
+      "planet": "Venus",
+      "activationItems": [],
+      "remedies": ["water element", "blue items", "water feature"],
+      "description": "The Robbery Star. In Period 9, its energy turns negative. Associated with theft, betrayal, and conflicts involving words. Use water to weaken it."
+    },
+    {
+      "number": 8,
+      "chinese": "八白",
+      "name": "White 8",
+      "element": "Earth",
+      "nature": "Auspicious (transitioning)",
+      "quality": "Wealth, Property, Stability, Family Fortune",
+      "color": "White/Yellow",
+      "planet": "Saturn",
+      "activationItems": ["yellow crystals", "earth objects", "natural stones"],
+      "remedies": [],
+      "description": "The Wealth Star of the current era (transitioning to Period 9). Brings property gains and family wealth, though its power diminishes as Period 9 strengthens."
+    },
+    {
+      "number": 9,
+      "chinese": "九紫",
+      "name": "Purple 9",
+      "element": "Fire",
+      "nature": "Highly Auspicious (reigning star Period 9)",
+      "quality": "Fame, Recognition, Celebration, Future Prosperity",
+      "color": "Purple/Red",
+      "planet": "Mars",
+      "activationItems": ["candles", "red items", "bright lights", "fire element"],
+      "remedies": [],
+      "description": "The Multiplying Star and reigning star of Period 9 (2024-2043). The most powerful auspicious star of our era. Brings fame, recognition, joyful events, and multiplies the energy of whatever it touches."
+    }
+  ],
+  "annualStars": {
+    "2024": 9, "2025": 8, "2026": 7, "2027": 6, "2028": 5,
+    "2029": 4, "2030": 3, "2031": 2, "2032": 1, "2033": 9
+  },
+  "directions": {
+    "NW": 0, "N": 1, "NE": 2,
+    "W": 3, "C": 4, "E": 5,
+    "SW": 6, "S": 7, "SE": 8
+  }
+}

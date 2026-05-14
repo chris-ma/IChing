@@ -1,0 +1,102 @@
+{
+  "passages": {
+    "Wood": {
+      "chapter": 16,
+      "chinese": "致虛極，守靜篤。萬物並作，吾以觀復。",
+      "translation": "Attain the utmost emptiness; maintain steadfast stillness. The ten thousand things rise and fall, and I observe their return.",
+      "theme": "Cyclical Growth",
+      "advice": "Like the wood element that bends without breaking, embrace life's seasons with patient observation rather than forced action."
+    },
+    "Fire": {
+      "chapter": 8,
+      "chinese": "上善若水。水善利萬物而不爭，處衆人之所惡，故幾於道。",
+      "translation": "Highest good is like water. Water benefits all things without striving, dwelling in lowly places that people shun — thus it is close to the Tao.",
+      "theme": "Illuminated Service",
+      "advice": "The fire element gives light freely. Your greatest influence comes not from dominance but from warming others without consuming them."
+    },
+    "Earth": {
+      "chapter": 17,
+      "chinese": "太上，不知有之；其次，親而譽之；其次，畏之；其次，侮之。",
+      "translation": "The greatest leaders are barely known to the people. Next come those who are loved. Then those who are feared. Then those who are despised.",
+      "theme": "Grounded Integrity",
+      "advice": "The Earth person sustains others quietly. True leadership is invisible — your stability becomes the foundation upon which others build their lives."
+    },
+    "Metal": {
+      "chapter": 22,
+      "chinese": "曲則全，枉則直，窪則盈，弊則新，少則得，多則惑。",
+      "translation": "Yield and overcome; bend and become straight; be empty and become full; wear out and become new; have little and gain; have much and be confused.",
+      "theme": "Refined Refinement",
+      "advice": "The Metal person understands that true sharpness comes from knowing when to yield. Perfection is found not in addition but in elegant subtraction."
+    },
+    "Water": {
+      "chapter": 78,
+      "chinese": "天下莫柔弱於水，而攻堅強者莫之能勝。",
+      "translation": "Nothing in the world is as soft and yielding as water. Yet for dissolving the hard and inflexible, nothing can surpass it.",
+      "theme": "Persistent Wisdom",
+      "advice": "The Water person's greatest strength lies in their persistence. What appears weak shapes mountains over time — trust your capacity to flow around any obstacle."
+    },
+    "career_strong": {
+      "chapter": 9,
+      "chinese": "持而盈之，不如其已；揣而銳之，不可長保。",
+      "translation": "Better to stop short than to fill to the brim. Oversharpened, the blade's edge soon blunts.",
+      "theme": "Knowing When to Rest",
+      "advice": "Career success peaks when you know your limits. The wise leader delegates and creates space — constant striving leads to burnout."
+    },
+    "career_weak": {
+      "chapter": 64,
+      "chinese": "千里之行，始於足下。",
+      "translation": "A journey of a thousand miles begins with a single step.",
+      "theme": "Patient Persistence",
+      "advice": "Do not be discouraged by how far the goal seems. Each day's small, consistent effort quietly builds the foundation of lasting achievement."
+    },
+    "love_strong": {
+      "chapter": 28,
+      "chinese": "知其雄，守其雌，為天下谿。",
+      "translation": "Know the masculine, keep to the feminine, and be the valley of the world.",
+      "theme": "Receptive Love",
+      "advice": "Your natural strength is a gift, but love deepens when you create space for another. True intimacy is born from receptivity, not conquest."
+    },
+    "love_weak": {
+      "chapter": 35,
+      "chinese": "執大象，天下往。",
+      "translation": "Embrace the great image, and all under heaven comes to you.",
+      "theme": "Magnetic Presence",
+      "advice": "You need not pursue love desperately. Cultivate your inner wholeness, and like the Tao, the right connections will naturally find their way to you."
+    },
+    "health": {
+      "chapter": 44,
+      "chinese": "名與身孰親？身與貨孰多？得與亡孰病？",
+      "translation": "Fame or self: which matters more? Self or wealth: which is more precious? Gain or loss: which is more harmful?",
+      "theme": "Body as Temple",
+      "advice": "All achievement means nothing without the vessel of health. Prioritize rest, nourishment, and stillness. The body is the first home of the spirit."
+    },
+    "family": {
+      "chapter": 54,
+      "chinese": "修之於家，其德乃餘；修之於鄉，其德乃長。",
+      "translation": "Cultivate it in the family, and virtue will overflow. Cultivate it in the village, and virtue will grow.",
+      "theme": "Rippling Harmony",
+      "advice": "The harmony you cultivate within your family becomes the seed of wider peace. Every act of patience and love within your home sends ripples outward into the world."
+    },
+    "money": {
+      "chapter": 33,
+      "chinese": "知足者富。",
+      "translation": "Knowing contentment, one is wealthy.",
+      "theme": "True Abundance",
+      "advice": "Wealth is not only what arrives but what you perceive yourself to have. Cultivate gratitude and resourcefulness, and you will always find yourself in abundance."
+    },
+    "yearly_auspicious": {
+      "chapter": 81,
+      "chinese": "天之道，利而不害；聖人之道，為而不爭。",
+      "translation": "The Tao of heaven benefits and does not harm. The way of the sage acts but does not compete.",
+      "theme": "Flowing Abundance",
+      "advice": "This is a year to act with effortless grace. Move with the current rather than against it, and heaven's favor will flow naturally toward your endeavors."
+    },
+    "yearly_challenging": {
+      "chapter": 76,
+      "chinese": "人之生也柔弱，其死也堅強。萬物草木之生也柔脆，其死也枯槁。",
+      "translation": "A man is born gentle and weak. At his death he is hard and stiff. In life, the grass and trees are soft and supple. In death they are dry and brittle.",
+      "theme": "Resilient Softness",
+      "advice": "In challenging times, cultivate the suppleness of the living. Rigid resistance breaks; gentle flexibility endures. The storms this year are teachers, not enemies."
+    }
+  }
+}
